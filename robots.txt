@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://hmshahinalom69.github.io/My-personal-blog/sitemap.xml
+
+Sitemap: https://digitaladcraft.netlify.app/sitemap.xml
