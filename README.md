@@ -1,7 +1,7 @@
-# Digital AdCraft — Ads Campaign Agency
+# Mahmud Shahin × Digital AdCraft
+
+One combined website: Mahmud Shahin (digital marketing, video editing, documentary) + Digital AdCraft (ads campaign agency — Facebook Ads, Google Ads, Marketplace Ads, Business Manager setup).
+
+Live: https://hmshahinalom69.github.io/Mahmud-shahin/ · https://hmshahinalom69.github.io/My-personal-blog/
 
 Ads, Earn, Grow — Smarter with Digital AdCraft.
-Facebook Ads · Google Ads · Marketplace Ads · Business Manager Setup · Video Editing · Social Media Marketing.
-Dhaka, Bangladesh · ESTD 2025 · Founder: Mahmud Shahin
-
-Live site: https://hmshahinalom69.github.io/My-personal-blog/
